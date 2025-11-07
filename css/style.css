@@ -1,0 +1,18 @@
+@charset "UTF-8";
+body, html {
+    margin: 0;
+    padding: 0;
+}
+* {
+    box-sizing: border-box;
+}
+section{
+    height: 100vh;
+    width: 100%;
+}
+
+main section:nth-child(1){    background-color: aqua;}
+main section:nth-child(2){    background-color:beige;}
+main section:nth-child(3){    background-color: blue;}
+main section:nth-child(4){    background-color: blueviolet;}
+main section:nth-child(5){    background-color: brown;}
